@@ -1,2 +1,7 @@
 # DSA
-Practicing DSA with Java and Python — began with a course right after FY and now building on it in SY.
+This repository contains my practice for Data Structures and Algorithms (DSA) using Java and Python.
+I started this learning journey after my First Year through a course by my professor and am continuing it in my Second Year.
+
+## Folder Structure
+- `java/` — Java programs and exercises  
+- `python/` — Python programs and exercises
